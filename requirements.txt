@@ -1,0 +1,7 @@
+# Core system: no third-party dependencies (Python 3.10+ standard library).
+# Optional extras for a production deployment / alternative backends:
+# fastapi>=0.110
+# uvicorn>=0.29
+# chromadb>=0.5
+# openai>=1.30
+# pytest>=8.0

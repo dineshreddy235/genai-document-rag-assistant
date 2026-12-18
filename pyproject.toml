@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genai-document-rag-assistant"
+version = "1.0.0"
+description = "Offline-first, citation-grounded RAG question answering over enterprise documents, with evaluation harness, CLI and HTTP API."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dinesh Reddy G.V" }]
+keywords = ["rag", "generative-ai", "llm", "embeddings", "retrieval", "evaluation"]
+dependencies = []
+
+[project.scripts]
+rag-assistant = "rag_assistant.cli:main"
+
+[tool.setuptools]
+packages = ["rag_assistant"]
