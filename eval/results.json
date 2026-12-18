@@ -1,0 +1,230 @@
+{
+  "top_k": 3,
+  "questions": 13,
+  "answerable": 10,
+  "unanswerable": 3,
+  "precision_at_k": 0.6667,
+  "recall_at_k": 1.0,
+  "mrr": 1.0,
+  "citation_coverage": 1.0,
+  "abstention_accuracy": 1.0,
+  "rows": [
+    {
+      "question": "How many days of paid time off do full-time employees receive?",
+      "expected_sources": [
+        "company_policy.txt"
+      ],
+      "retrieved_sources": [
+        "company_policy.txt",
+        "company_policy.txt",
+        "product_faq.md"
+      ],
+      "abstained": false,
+      "citations": [
+        "company_policy.txt:0"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How many days per week may employees work remotely?",
+      "expected_sources": [
+        "company_policy.txt"
+      ],
+      "retrieved_sources": [
+        "company_policy.txt",
+        "product_faq.md",
+        "engineering_handbook.md"
+      ],
+      "abstained": false,
+      "citations": [
+        "company_policy.txt:0"
+      ],
+      "precision_at_k": 0.3333,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How many weeks of paid parental leave do primary caregivers receive?",
+      "expected_sources": [
+        "company_policy.txt"
+      ],
+      "retrieved_sources": [
+        "company_policy.txt",
+        "company_policy.txt",
+        "product_faq.md"
+      ],
+      "abstained": false,
+      "citations": [
+        "company_policy.txt:0",
+        "company_policy.txt:1"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How much does the Nimbus Analytics Growth plan cost per user per month?",
+      "expected_sources": [
+        "product_faq.md"
+      ],
+      "retrieved_sources": [
+        "product_faq.md",
+        "product_faq.md",
+        "product_faq.md"
+      ],
+      "abstained": false,
+      "citations": [
+        "product_faq.md:0",
+        "product_faq.md:1"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "What is the first support response time for critical issues?",
+      "expected_sources": [
+        "product_faq.md"
+      ],
+      "retrieved_sources": [
+        "product_faq.md",
+        "product_faq.md",
+        "company_policy.txt"
+      ],
+      "abstained": false,
+      "citations": [
+        "product_faq.md:0"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How long is raw event data retained on the Starter plan?",
+      "expected_sources": [
+        "product_faq.md"
+      ],
+      "retrieved_sources": [
+        "product_faq.md",
+        "product_faq.md",
+        "product_faq.md"
+      ],
+      "abstained": false,
+      "citations": [
+        "product_faq.md:1"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "What was the sample company's total revenue and revenue growth in fiscal year 2025?",
+      "expected_sources": [
+        "sample_sec_filing_excerpt.txt"
+      ],
+      "retrieved_sources": [
+        "sample_sec_filing_excerpt.txt",
+        "sample_sec_filing_excerpt.txt",
+        "company_policy.txt"
+      ],
+      "abstained": false,
+      "citations": [
+        "sample_sec_filing_excerpt.txt:0",
+        "sample_sec_filing_excerpt.txt:1"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How much was stock-based compensation expense in the sample filing?",
+      "expected_sources": [
+        "sample_sec_filing_excerpt.txt"
+      ],
+      "retrieved_sources": [
+        "sample_sec_filing_excerpt.txt",
+        "sample_sec_filing_excerpt.txt",
+        "company_policy.txt"
+      ],
+      "abstained": false,
+      "citations": [
+        "sample_sec_filing_excerpt.txt:0",
+        "sample_sec_filing_excerpt.txt:1"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "How many approving reviews does a pull request need before merging?",
+      "expected_sources": [
+        "engineering_handbook.md"
+      ],
+      "retrieved_sources": [
+        "engineering_handbook.md",
+        "company_policy.txt",
+        "company_policy.txt"
+      ],
+      "abstained": false,
+      "citations": [
+        "engineering_handbook.md:0"
+      ],
+      "precision_at_k": 0.3333,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "When do production deployments happen?",
+      "expected_sources": [
+        "engineering_handbook.md"
+      ],
+      "retrieved_sources": [
+        "engineering_handbook.md",
+        "engineering_handbook.md",
+        "company_policy.txt"
+      ],
+      "abstained": false,
+      "citations": [
+        "engineering_handbook.md:0"
+      ],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "question": "What is the capital of France?",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "company_policy.txt",
+        "company_policy.txt",
+        "engineering_handbook.md"
+      ],
+      "abstained": true,
+      "citations": []
+    },
+    {
+      "question": "Who won the football championship last year?",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "sample_sec_filing_excerpt.txt",
+        "sample_sec_filing_excerpt.txt",
+        "company_policy.txt"
+      ],
+      "abstained": true,
+      "citations": []
+    },
+    {
+      "question": "What is the best recipe for chocolate cake?",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "company_policy.txt",
+        "company_policy.txt",
+        "engineering_handbook.md"
+      ],
+      "abstained": true,
+      "citations": []
+    }
+  ]
+}
