@@ -1,0 +1,7 @@
+SAMPLE SEC filing excerpt (fictional company, written for this demo only; not a real filing).
+
+Acme Cloud Systems reported total revenue of 412 million dollars for fiscal year 2025, representing revenue growth of 18 percent compared with fiscal year 2024. Subscription revenue accounted for 86 percent of total revenue.
+
+Net income for fiscal year 2025 was 54 million dollars, compared with net income of 31 million dollars in the prior year. Stock-based compensation expense was 38 million dollars for the year.
+
+The company expects fiscal year 2026 revenue growth of between 14 percent and 16 percent. Management identified customer concentration and foreign exchange movements as the principal risk factors for the coming year.
